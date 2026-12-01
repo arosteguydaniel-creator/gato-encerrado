@@ -198,7 +198,12 @@
     history.replaceState(null, "", url);
   }
 
-  document.querySelectorAll(".idioma").forEach((b) => b.addEventListener("click", () => aplicar(b.dataset.lang)));
+  // En español se juega el multijugador en línea (con bots que agrega el host), en la raíz del sitio.
+  // Esta app contra gatos virtuales queda para inglés y japonés.
+  document.querySelectorAll(".idioma").forEach((b) => b.addEventListener("click", () => {
+    if (b.dataset.lang === "es" && location.hostname.endsWith("pages.dev")) { location.href = "../?lang=es"; return; }
+    aplicar(b.dataset.lang);
+  }));
 
   window.I18N = { t, aplicar, idioma: () => idioma };
   aplicar(detectar());
