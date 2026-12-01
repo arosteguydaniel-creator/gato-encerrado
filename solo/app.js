@@ -64,7 +64,7 @@
     estado = {
       jugadores,
       dif: DIFICULTAD[$("#dificultad").value],
-      giros: $("#giros").checked,
+      giros: true, // siempre; quien atrapa puede tocar "Seguir" sin cambiar
       cartas: CARTAS.map((c, i) => ({ ...c, ranura: ranuras[i], encerrado: false, el: null })),
       fase: "espera", // espera | rodando | ronda | cambio | fin
       objetivo: null,
