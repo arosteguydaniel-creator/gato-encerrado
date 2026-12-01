@@ -1,5 +1,12 @@
 # Gato Encerrado 🐱🍣
 
+> **Desde diciembre 2026:** `https://gato-encerrado.pages.dev/` es el **Gato encerrado multijugador en línea**
+> (cada uno desde su celular; el host puede sumar hasta 3 gatos bot, también para jugar solo).
+> El sitio de Cloudflare Pages lo muestra con un proxy (`_worker.js`) al servidor del multijugador en Render
+> (repo `vacan-multijugador`, carpeta `gato/`). La app de abajo, contra gatos virtuales, quedó en **`/solo/`** para
+> inglés y japonés: `?lang=en` y `?lang=ja` (y los navegadores en japonés) van ahí solos. `_routes.json` deja `/solo/*`
+> como archivos estáticos sin pasar por el proxy. Para probar el proxy con otro servidor, define `ORIGEN` en Cloudflare Pages.
+
 Versión web de prueba de **Gato Encerrado**, el juego de reflejos y memoria felina de **La Vaca del Tablero**.
 
 > ¡Lanza el dado, agudiza la vista y sé el más rápido en atrapar al gato!
@@ -15,7 +22,7 @@ La app está en español, inglés y japonés (すしネコ). Toma el idioma del 
 
 ## Cómo jugarlo
 
-Abre `index.html` en el navegador, o sírvelo con cualquier servidor estático:
+Abre `solo/index.html` en el navegador, o sírvelo con cualquier servidor estático:
 
 ```bash
 python3 -m http.server 8000
