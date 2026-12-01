@@ -9,8 +9,8 @@
  * Para eventos propios: window.vacaEvento("Nombre", { value: 1000, currency: "CLP" })
  */
 (function () {
-  var CF_TOKEN = "";      // Cloudflare › Analytics & Logs › Web Analytics › token del sitio
-  var META_PIXEL = "";    // Meta Events Manager › Orígenes de datos › ID del píxel (solo números)
+  var CF_TOKEN = "e867444131004c77ab520c89c282b290";      // Cloudflare › Analytics & Logs › Web Analytics › token del sitio
+  var META_PIXEL = "3741048475982923";    // Meta Events Manager › Orígenes de datos › ID del píxel (solo números)
   var TIKTOK_PIXEL = "";  // TikTok Ads Manager › Herramientas › Eventos › ID del píxel
 
   var q = location.search;
