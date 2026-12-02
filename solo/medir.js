@@ -11,7 +11,7 @@
 (function () {
   var CF_TOKEN = "e867444131004c77ab520c89c282b290";      // Cloudflare › Analytics & Logs › Web Analytics › token del sitio
   var META_PIXEL = "3741048475982923";    // Meta Events Manager › Orígenes de datos › ID del píxel (solo números)
-  var TIKTOK_PIXEL = "";  // TikTok Ads Manager › Herramientas › Eventos › ID del píxel
+  var TIKTOK_PIXEL = "DC7M5EBC77U703IH27IG";  // TikTok Ads Manager › Herramientas › Eventos › ID del píxel
 
   var q = location.search;
   // En la pantalla proyectada y en el panel de admin no medimos ni mostramos avisos
